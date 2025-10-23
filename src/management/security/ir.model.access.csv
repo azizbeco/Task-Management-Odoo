@@ -1,0 +1,15 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_management_project_ceo,access_management_project_ceo,management.model_m_project,group_ceo,1,0,0,0
+access_management_task_ceo,access_management_task_ceo,management.model_m_task,group_ceo,1,0,0,0
+
+access_management_task_team_lead,access_management_task_team_lead,management.model_m_task,group_team_lead,1,1,1,1
+access_management_project_team_lead,access_management_project_team_lead,management.model_m_project,group_team_lead,1,1,1,1
+
+access_management_task_developer,access_management_task_developer,management.model_m_task,group_developer,1,0,0,0
+access_management_project_developer,access_management_project_developer,management.model_m_project,group_developer,1,0,0,0
+
+access_management_project_own,access_management_project_own,management.model_m_project,group_project_own,1,1,1,1
+access_management_task_own,access_management_task_own,management.model_m_task,group_project_own,1,1,1,1
+,,,,,,,
+access_management_task_team_lead_rule,access_management_task_team_lead_rule,management.model_m_task,group_project_team_lead,1,1,1,1
+access_management_project_team_lead_rule,access_management_project_team_lead_rule,management.model_m_project,group_project_team_lead,1,1,1,1
